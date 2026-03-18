@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files — NEVER commit these
+.env
+client/.env
+server/.env
+ai-engine/.env
+**/.env
+
+# Python
+ai-engine/venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+ai-engine/*.egg-info/
+
+# Qdrant storage (generated at runtime)
+ai-engine/storage/
+C:/qdrant/storage/
+
+# Build outputs
+client/dist/
+client/build/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+
+# Model cache (huge files, not needed in repo)
+ai-engine/.cache/
+ai-engine/models/
